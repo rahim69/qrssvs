@@ -2,7 +2,12 @@ Package: qrssvs
 Type: Package
 Title: Bayesian Quantile Regression with Stochastic Search Variable Selection
 Version: 0.1.0
-Authors@R: c(person("Rahim", "Alhamzawi", role = "aut"))
+Authors@R: 
+    person(given   = "Rahim",
+           family  = "Alhamzawi",
+           email   = "rahim.alhamzawi@qu.edu.iq",
+           role    = c("aut", "cre"),
+           comment = c(ORCID = "0000-0003-1912-9579"))
 Description: High-dimensional Bayesian quantile regression using Stochastic Search Variable Selection
             (SSVS) with Student-t slab priors and fast O(p q^2) Schur-complement and Givens-rotation
             Cholesky updates. Supports continuous, binary, left/right/interval-censored Tobit, and count
