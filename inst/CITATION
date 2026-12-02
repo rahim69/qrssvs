@@ -1,0 +1,16 @@
+bibentry(
+  bibtype     = "Misc",
+  header      = "If you use qrssvs in your work, please cite the following paper:",
+  title       = "Variable selection in count quantile regression via Gibbs sampling",
+  author      = c(
+    person("Rahim", "Alhamzawi"),
+    person("Noor", "Thair")
+  ),
+  year        = "2026",
+  note        = "Under review",
+  textVersion = paste(
+    "Rahim Alhamzawi and Noor Thair (2026).",
+    "Variable selection in count quantile regression via Gibbs sampling.",
+    "Under review."
+  )
+)

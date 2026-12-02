@@ -1,0 +1,16 @@
+Package: qrssvs
+Type: Package
+Title: Bayesian Quantile Regression with Stochastic Search Variable Selection
+Version: 0.1.0
+Authors@R: c(person("Rahim", "Alhamzawi", role = "aut"))
+Description: High-dimensional Bayesian quantile regression using Stochastic Search Variable Selection
+            (SSVS) with Student-t slab priors and fast O(p q^2) Schur-complement and Givens-rotation
+            Cholesky updates. Supports continuous, binary, left/right/interval-censored Tobit, and count
+            outcomes.
+License: GPL (>= 2)
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: Rcpp (>= 1.1.1), graphics, stats, utils, grDevices
+LinkingTo: Rcpp, RcppArmadillo
+Config/roxygen2/version: 8.1.1
+Suggests: parallel
